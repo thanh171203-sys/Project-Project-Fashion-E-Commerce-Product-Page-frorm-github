@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task LT2.10</title>
+    <style>
+    body{
+        display: flex;
+        width: auto;
+        height: auto;
+    }
+    #flex-container {
+        display: flex;
+        width: 100%;
+        height: 100vh;
+    }
+    .left-content {
+        height: 100%;
+        display: flex;
+        flex: 1;
+    }
+    .main-img{
+        flex: 1;
+    }
+    .main-img img {
+        height: 100%;
+        padding: 10px;
+        object-fit: cover;
+    }
+    .sub-img {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .sub-img img {
+        display: flex;
+       
+        height: 25%;
+        margin: 3px;
+        object-fit: cover;
+    }
+    .right-content {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        padding: 10px;
+        justify-content: center;
+        align-items: center;
+    }
+    .top-bar {
+        display: flex;
+        margin-left: auto;
+        align-items: center;
+        font-size: 14px;
+        margin-bottom: 20px;
+    }
+   
+    .top-bar img {
+        width: 25px;
+        height: 25px;
+        margin-left: 10px;
+    }
+
+    .product-info {
+    margin-left: auto;
+    text-align: right;
+}
+    
+    .product-info h1 {  
+        font-size: 32px;
+        font-weight: 400;
+    }
+
+    .price {
+        font-size: 22px;
+        margin: 10px 0;
+    }
+    .code {
+        font-size: 14px;
+        color: #828282;
+        margin-bottom: 15px;
+       
+    }
+    .desc{
+        font-size: 14px;
+        line-height: 18px;
+    }
+    .sizes button{
+        font-size: 14px;
+        padding: 12px;
+        margin: 3px;
+        width: 42px;
+        height: 42px;
+        border: 1px solid black;
+    }
+    .guide{
+        font-size: 12px;
+        text-decoration: underline;
+        text-align: right;
+        display: flex;
+        justify-content: flex-end;
+    }
+    .add-btn{
+        background-color: black;
+        color: white;
+        display: flex;
+        margin-left: auto;
+        font-size: 18px;
+        padding: 15px;
+        left: 15px;
+        right: 15px;
+        top: 20px;
+        bottom: 20px;
+    }
+    .favorite .shipping {
+        display: flex;
+        justify-content: flex-end;
+        font-size: 12px;
+        line-height: 15px;
+    }
+
+    </style>
+</head>
+<body>
+    <div id="flex-container">
+   
+    <div class="left-content">
+        <div class="main-img">
+            <img src="images/image1.png" alt="">
+        </div>
+        <div class="sub-img">
+            <img src="images/image2.png" alt="">
+            <img src="images/image3.png" alt="">
+            <img src="images/image4.png" alt="">
+            <img src="images/image5.png" alt="">
+        </div>
+    </div>
+
+    <div class="right-content">
+
+        <div class="top-bar">
+            <span>BEGIN SESSION</span>
+            <img src="images/Card.png" alt="">
+        </div>
+
+       
+        <div class="product-info">
+            <h1>TRACK BUTTONS</h1>
+            <p class="price">$ 199,99</p>
+            <p class="code">IVORY WHITE | 7272/337</p>
+
+            <p class="desc">
+                We work with our suppliers, workers, unions and international bodies to develop a supply chain
+                where human rights are respected and promoted.
+            </p>
+
+            <div class="sizes">
+                <button>EP</button>
+                <button>P</button>
+                <button>M</button>
+                <button>G</button>
+                <button>EG</button>
+            </div>
+
+            <p class="guide">SIZE GUIDE</p>
+
+            <button class="add-btn">ADD TO BAG</button>
+
+            <p class="favorite">ADD TO FAVORITES</p>
+            <p class="shipping">CALCULATE SHIPPING AND DELIVERY</p>
+        </div>
+
+    </div>
+</div>
+</body>
+</html>
